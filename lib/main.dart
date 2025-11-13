@@ -41,6 +41,30 @@ class MainApp extends StatelessWidget {
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 16),
               ),
+              SizedBox(height: 30),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: [
+                  ElevatedButton(
+                    onPressed: () {
+                      print('Tu as clique sur Commencer');
+                    },
+                    child: Text("Commencer"),
+                  ),
+                  OutlinedButton(
+                    onPressed: () {
+                      print("tu as clique sur En savoir plus.");
+                    },
+                    child: Text("En savoir plus"),
+                  ),
+                  TextButton(
+                    onPressed: () {
+                      print("tu as clique sur Valider");
+                    },
+                    child: Text("Valider"),
+                  ),
+                ],
+              ),
             ],
           ),
         ),
